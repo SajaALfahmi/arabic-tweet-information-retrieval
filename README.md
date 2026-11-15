@@ -75,6 +75,21 @@ The notebook implements the following evaluation metrics:
 
 The evaluation section includes relevance judgments for a limited set of queries. The evaluation dataset should be expanded before drawing general conclusions about comparative model performance.
 
+## Results
+
+| Model | MAP | Precision@10 | nDCG@10 |
+|---|---|---|---|
+| TF-IDF | 0.131 | 0.16 | 0.173 |
+| **BM25** | **0.148** | **0.18** | **0.187** |
+| BM25 + Query Expansion | 0.035 | 0.06 | 0.080 |
+| BM25 + AraBERT Re-ranking | 0.114 | 0.16 | 0.165 |
+
+- BM25 achieved the best overall performance on this evaluation.
+- Word2Vec query expansion reduced performance due to semantic drift in the expanded terms.
+- Zero-shot AraBERT re-ranking did not improve over BM25 on short, informal tweets.
+
+These results are preliminary, since relevance judgments cover only one evaluation query.
+
 ## Future Improvements
 
 - Expand relevance judgments across all evaluation queries.
