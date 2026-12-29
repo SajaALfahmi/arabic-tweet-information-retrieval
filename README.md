@@ -8,6 +8,8 @@ This project implements an end-to-end Arabic text retrieval pipeline, combining 
 
 The system processes Arabic tweets, builds an inverted index, retrieves candidate documents, and ranks results using different information retrieval approaches.
 
+[![Architecture diagram of sajaalfahmi/arabic-tweet-information-retrieval](https://gitdiagram.com/sajaalfahmi/arabic-tweet-information-retrieval/diagram.png)](https://gitdiagram.com/sajaalfahmi/arabic-tweet-information-retrieval?utm_source=readme&utm_medium=picture)
+
 ## Features
 
 - **Arabic Text Preprocessing:** Text normalization, tokenization, and noise removal.
@@ -99,7 +101,7 @@ These results are preliminary, since relevance judgments cover only one evaluati
 
 ## Project Type
 
-Academic / Technical Project — Information Retrieval and Natural Language Processing (NLP).
+Academic / Technical Project — Information Retrieval 
 
 ## Contributors
 
